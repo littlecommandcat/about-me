@@ -1,7 +1,7 @@
 ---
 import "../styles/global.css";
 import DiscordPreview from "../components/DiscordPreview.astro";
-import { icon } from "../lib/display";
+import { CAT_ICON } from "../lib/display";
 ---
 
 <!doctype html>
@@ -24,7 +24,7 @@ import { icon } from "../lib/display";
       <header id="header-with-line">
         <a href="/" style="display: inline-block; line-height: 0;">
           <img
-            src={`${import.meta.env.BASE_URL}img/cat-christmas.png`}
+            src={`${import.meta.env.BASE_URL}img/${CAT_ICON}`}
             alt="littlecommandcat"
             width="88"
             height="88"
