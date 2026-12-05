@@ -1,0 +1,1 @@
+export const CAT_ICON = "cat-christmas.png";

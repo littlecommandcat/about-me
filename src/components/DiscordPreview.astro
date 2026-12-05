@@ -6,7 +6,7 @@ interface Props {
 
 const { title, description } = Astro.props;
 const url = new URL(Astro.url.pathname, Astro.site).href;
-const image = new URL('img/cat.png', Astro.site).href;
+const image = new URL('img/cat-christmas.png', Astro.site).href;
 const payload = JSON.stringify({
   component: {
     type: 17,

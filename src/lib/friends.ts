@@ -24,7 +24,7 @@ export const friendSites: FriendSite[] = [
   {
     name: "草薙明音",
     url: "https://cathome.shop/kusanagi-akane",
-    avatar_url: "https://cathome.shop/favicon.ico",  // 等他修好ico
+    avatar_url: "https://nyanko.host/_astro/kusanagi.Ce7JeO_b_Z1kgp66.webp",
     description: "我是草薙明音，常被叫作貓貓。平常主要做網站、Discord 機器人和社群管理"
   },
   {
