@@ -34,6 +34,13 @@ export const friendSites: FriendSite[] = [
     description: "名字叫 co2，因為我覺得自己就像空氣裡的二氧化碳。"
   },
   {
+    name: "LALALA",
+    url: "https://lalala.wtf/",
+    avatar_url: "https://lalala.wtf/web.jpg",
+    description: "百合萬歲!"
+    banner_url:"https://lalala.wtf/nazuna.png",
+  },
+  {
     name: "lnstw",
     url: "https://willis.lnstw.xyz",
     avatar_url: "https://willis.lnstw.xyz/images/avatar.png",
