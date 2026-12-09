@@ -37,7 +37,7 @@ export const friendSites: FriendSite[] = [
     name: "LALALA",
     url: "https://lalala.wtf/",
     avatar_url: "https://lalala.wtf/web.jpg",
-    description: "百合萬歲!"
+    description: "百合萬歲!",
     banner_url:"https://lalala.wtf/nazuna.png",
   },
   {
