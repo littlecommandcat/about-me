@@ -49,15 +49,21 @@ export const friendSites: FriendSite[] = [
   },
   {
     name: "Tofu",
-    url: "https://tofu1201.tw/",
+    url: "https://tofu1201.tw",
     avatar_url: "https://1.gravatar.com/avatar/4b922be5ec13d4d88712c5d0ac023d9231181f0ec9a10088b993666c32f8e867?size=512",
     description: "一個喜歡寫程式、研究各種技術的學生開發者"
   },
   {
     name: "芒果凍布丁",
-    url: "https://blog.ytmango.uk/",
+    url: "https://blog.ytmango.uk",
     avatar_url: "https://avatars.githubusercontent.com/u/74277414",
     description: "我是芒果凍布丁 aka 芒果\n熱衷於程式設計，最擅長的語言是 Python"
+  },
+  {
+    name: "ZORN",
+    url: "https://zorn.pages.dev",
+    avatar_url: "https://zorn.pages.dev/ZORN.png",
+    description: "一個簡單使用的機器人與他的開發者",
   },
   {
     name: "Taicoolah",
