@@ -67,12 +67,6 @@ export const friendSites: FriendSite[] = [
     description: "我是芒果凍布丁 aka 芒果\n熱衷於程式設計，最擅長的語言是 Python"
   },
   {
-    name: "ZORN",
-    url: "https://zorn.pages.dev",
-    avatar_url: "https://zorn.pages.dev/ZORN.png",
-    description: "一個簡單使用的機器人與他的開發者",
-  },
-  {
     name: "Taicoolah",
     url: "https://taicoolah.com",
     avatar_url: "https://taicoolah.com/icon.png",
@@ -83,6 +77,18 @@ export const friendSites: FriendSite[] = [
     url: "https://nyanko.host",
     avatar_url: "https://nyanko.host/_astro/icon.Dnpdb9pn_2nszK9.webp",
     description: "讓你的機器人及網頁應用全天候在線。",
+  },
+  {
+    name: "ZORN",
+    url: "https://zorn.pages.dev",
+    avatar_url: "https://zorn.pages.dev/ZORN.png",
+    description: "一個簡單使用的機器人與他的開發者",
+  },
+  {
+    name: "商城小助手",
+    url: "https://storebuddy.xyz/",
+    avatar_url: "https://storebuddy.xyz/static/images/logo.jpg",  // 稍後修復
+    description: "讓 Discord 商城營運 更快速、更直覺， 從成交到成長 全部集中在同一套系統",
   }
   // {
   //   name: "Yuxuan",
