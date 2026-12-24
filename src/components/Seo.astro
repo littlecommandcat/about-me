@@ -1,0 +1,96 @@
+---
+import { commandcat } from "../lib/contact";
+
+interface Props {
+  title: string;
+  description: string;
+  home?: boolean;
+  noindex?: boolean;
+}
+
+const { title, description, home = false, noindex = false } = Astro.props;
+
+const SITE_NAME = "littlecommandcat";
+const ALIASES = ["指令貓", "CommandCat", "command_cat", "littlecommandcat", "cmdcat"];
+
+const siteUrl = new URL("/", Astro.site).href;
+const url = new URL(Astro.url.pathname, Astro.site).href;
+const image = new URL("img/cat.png", Astro.site).href;
+
+const person = {
+  "@type": "Person",
+  "@id": `${siteUrl}#person`,
+  name: "指令貓",
+  alternateName: ALIASES.filter((alias) => alias !== "指令貓"),
+  url: siteUrl,
+  image,
+  sameAs: [
+    "https://github.com/littlecommandcat",
+    `https://discord.com/users/${commandcat.discord_id}`,
+  ],
+};
+
+const website = {
+  "@type": "WebSite",
+  "@id": `${siteUrl}#website`,
+  name: SITE_NAME,
+  alternateName: ALIASES,
+  url: siteUrl,
+  inLanguage: "zh-Hant",
+  publisher: { "@id": person["@id"] },
+};
+
+const graph = home
+  ? [
+      website,
+      person,
+      {
+        "@type": "ProfilePage",
+        "@id": `${url}#webpage`,
+        url,
+        name: title,
+        description,
+        inLanguage: "zh-Hant",
+        isPartOf: { "@id": website["@id"] },
+        mainEntity: { "@id": person["@id"] },
+      },
+    ]
+  : [
+      {
+        "@type": "WebPage",
+        "@id": `${url}#webpage`,
+        url,
+        name: title,
+        description,
+        inLanguage: "zh-Hant",
+        isPartOf: { "@id": `${siteUrl}#website`, "@type": "WebSite", name: SITE_NAME, url: siteUrl },
+        author: { "@id": `${siteUrl}#person`, "@type": "Person", name: "指令貓", url: siteUrl },
+      },
+    ];
+
+const jsonLd = JSON.stringify({
+  "@context": "https://schema.org",
+  "@graph": graph,
+}).replace(/</g, "\\u003c");
+---
+
+<title>{title}</title>
+<meta name="description" content={description} />
+<meta name="author" content="指令貓 (littlecommandcat)" />
+<meta name="keywords" content={ALIASES.join(", ")} />
+{
+  noindex ? (
+    <meta name="robots" content="noindex, follow" />
+  ) : (
+    <>
+      <meta name="robots" content="index, follow, max-image-preview:large" />
+      <link rel="canonical" href={url} />
+      <script is:inline type="application/ld+json" set:html={jsonLd} />
+    </>
+  )
+}
+<meta property="og:locale" content="zh_TW" />
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:title" content={title} />
+<meta name="twitter:description" content={description} />
+<meta name="twitter:image" content={image} />
